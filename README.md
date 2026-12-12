@@ -167,6 +167,31 @@ endpoint list.
 - **[Terms of trade](https://true402.dev/terms)** · **[Privacy](https://true402.dev/privacy)** — what
   paying agrees to, and exactly what is retained. Written for the agent deciding whether to spend.
 
+## Guides
+
+Free tools:
+
+- [Rug pull checker](https://true402.dev/rug-pull-checker) — Base, Ethereum, BNB Chain and Solana, no wallet
+- [Base honeypot checker](https://true402.dev/check) · [Rug radar](https://true402.dev/radar)
+
+x402 and agent payments:
+
+- [What is x402?](https://true402.dev/guides/what-is-x402)
+- [Agentic payments, explained](https://true402.dev/guides/agentic-payments)
+- [x402 facilitators: what they do, which to use](https://true402.dev/guides/x402-facilitator)
+- [x402 and MCP: paid tools for AI agents](https://true402.dev/guides/x402-mcp)
+- [x402 vs MPP, AP2, ACP and UCP](https://true402.dev/guides/x402-vs-ap2-acp-mpp-ucp)
+- [x402 security: known attacks and defences](https://true402.dev/guides/x402-security)
+- [x402 fees](https://true402.dev/guides/x402-fees) · [The x402 Bazaar](https://true402.dev/guides/x402-bazaar)
+
+Token safety and data:
+
+- [How to avoid a crypto rug pull](https://true402.dev/guides/how-to-avoid-a-crypto-rug-pull)
+- [Honeypot tokens, explained](https://true402.dev/guides/honeypot-simulation-explained)
+- [Rug-check a token from an AI agent](https://true402.dev/guides/rug-check-base-trading-agent)
+- [Polymarket API guide: keys, rate limits, Gamma, CLOB, US](https://true402.dev/guides/polymarket-api)
+- [All guides](https://true402.dev/guides)
+
 ## Machine discovery
 
 Everything an agent needs is served without a human in the loop:
