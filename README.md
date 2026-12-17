@@ -40,8 +40,8 @@ so no signature is needed to learn what a transaction would do — and a preflig
 sign would be a more attractive target than the transaction it was asked to inspect. There is no key
 material in the request, so it cannot broadcast, front-run, or lose custody of anything.
 
-It never returns "safe". A clean result is `risk: none-observed`, and every response carries the
-limits that answer is subject to.
+It never returns "safe". A clean result is `risk: none-observed` (`unknown` if the simulation could not
+finish), and every response carries the limits that answer is subject to.
 
 ### `POST /v1/base/liquidity-history` — what already happened · $0.005
 
